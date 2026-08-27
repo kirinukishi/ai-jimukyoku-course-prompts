@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="AI×事務局講座で使う実演プロンプトと、講座用LP完成見本です。">
+<title>AI×事務局講座｜実演プロンプト</title>
+<style>
+:root{--bg:#f4ecdf;--paper:#fffaf0;--nav:#fffdf9;--ink:#302b26;--muted:#675e55;--line:#d4c4ad;--accent:#bf503e;--accent-dark:#9f3e30;--resource:#355e4d;--shadow:#d5c3aa}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;line-height:1.75}.shell{display:grid;grid-template-columns:minmax(260px,310px) minmax(0,1fr);min-height:100vh}.sidebar{position:sticky;top:0;height:100vh;overflow-y:auto;padding:28px 18px;background:var(--nav);border-right:1px solid var(--line)}.brand{padding:0 10px 22px;border-bottom:1px solid var(--line)}.eyebrow{margin:0 0 4px;color:var(--accent);font-size:12px;font-weight:900;letter-spacing:.12em}.brand h1{margin:0;font-size:24px;line-height:1.35}.brand p{margin:8px 0 0;color:var(--muted);font-size:13px}.tabs{display:grid;gap:9px;padding:20px 0}.tab{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid #aa987e;border-radius:12px;padding:13px 14px;background:#fff;color:var(--ink);font:inherit;font-size:14px;font-weight:800;line-height:1.45;text-align:left;text-decoration:none;cursor:pointer;transition:background .16s,border-color .16s,color .16s,transform .16s}.tab:hover{transform:translateX(2px);border-color:var(--accent)}.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}.tab.resource{background:#edf4ef;border-color:#9eb5a8;color:#244839}.tab.resource:hover{background:var(--resource);border-color:var(--resource);color:#fff}.tab .arrow{flex:none;font-size:17px}.privacy{margin:16px 2px 0;padding:12px;border-radius:10px;background:#f7eedc;color:#6a5848;font-size:12px}.content{width:min(100%,1100px);padding:42px clamp(20px,4vw,56px) 70px}.intro{margin:0 0 28px}.intro h2{margin:0 0 8px;font-size:clamp(28px,4vw,44px);line-height:1.25}.intro p{max-width:760px;margin:0;color:var(--muted)}.prompt{display:none;padding:clamp(20px,3vw,30px);background:var(--paper);border:2px solid #5b4e42;border-radius:15px;box-shadow:8px 9px var(--shadow)}.prompt.active{display:block}.head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start}.head h2{margin:0;font-size:clamp(21px,4vw,30px);line-height:1.4}.head p{margin:6px 0 0;font-size:14px;color:#6b6156}.copy{flex:none;border:0;border-radius:9px;padding:11px 18px;background:var(--accent);color:#fff;font:inherit;font-size:16px;font-weight:900;cursor:pointer}.copy:hover{background:var(--accent-dark)}.copy:focus-visible,.tab:focus-visible{outline:3px solid #efb589;outline-offset:3px}pre{margin:22px 0 0;padding:20px;background:#fcf7ef;border-radius:9px;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.75 ui-monospace,SFMono-Regular,Menlo,monospace}.noscript{margin:16px 0;padding:12px;background:#fff3ce;border:1px solid #edcb7d;border-radius:8px}@media(max-width:820px){.shell{display:block}.sidebar{position:static;height:auto;overflow:visible;padding:18px 14px;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:0 4px 14px}.brand p,.privacy{display:none}.tabs{display:flex;gap:8px;padding:14px 0 0;overflow-x:auto}.tab{flex:0 0 auto;width:auto;max-width:290px;border-radius:999px;padding:9px 14px;white-space:nowrap}.tab:hover{transform:none}.content{padding:26px 14px 50px}.intro h2{font-size:28px}.head{display:block}.copy{width:100%;margin-top:14px}pre{font-size:13px;padding:15px}}@media print{.sidebar,.copy{display:none}.shell{display:block}.content{padding:0}.prompt{display:block;box-shadow:none;break-after:page}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+<div class="brand"><p class="eyebrow">AI × 事務局講座</p><h1>実演メニュー</h1><p>左から実演を選ぶと、右側にプロンプトが表示されます。</p></div>
+<nav class="tabs" aria-label="講座実演メニュー">
+<button class="tab" type="button" data-i="0"><span>実演①｜サムネイルを作る</span><span class="arrow">›</span></button>
+<a class="tab resource" href="./骨折完全復活祭_lp完成見本/index.html" target="_blank" rel="noopener"><span>完成見本｜作ったLPを見る</span><span class="arrow" aria-hidden="true">↗</span></a>
+<button class="tab" type="button" data-i="1"><span>実演②-1｜ボラスタ共有スプシの土台を作る</span><span class="arrow">›</span></button>
+<button class="tab" type="button" data-i="2"><span>実演②-2｜Tシャツ列と集計表を追加する</span><span class="arrow">›</span></button>
+<button class="tab" type="button" data-i="3"><span>実演②-3｜当日役割を追加する</span><span class="arrow">›</span></button>
+<button class="tab" type="button" data-i="4"><span>実演③｜アンケートフォームを作る</span><span class="arrow">›</span></button>
+</nav>
+<p class="privacy">講座用の架空データのみを使用します。個人情報・決済情報は入力しません。</p>
+</aside>
+<main class="content">
+<header class="intro"><h2>講座実演プロンプト</h2><p>実演①はサムネイル、実演②はボラスタ共有スプシ、実演③はアンケートフォーム。本文だけコピーしてChatGPTへ送れます。</p></header>
+<noscript><p class="noscript">プロンプトの切り替えにはJavaScriptを有効にしてください。</p></noscript>
+<section class="prompt" data-i="0"><div class="head"><div><h2>実演①｜サムネイルを作る</h2><p>本文だけをコピーしてChatGPTへ送れます。</p></div><button class="copy" type="button">コピー</button></div><pre>添付画像のぞのりんを主役に、SNS告知用の正方形サムネイルを1枚作ってください。
+
+イベント名は「ぞのりん骨折完全復活祭」、日付は「11月11日」。
+骨折から完全復活したぞのりんを、楽しく祝うイベントです。利き腕を三角巾で吊り、反対の手で料理を食べる体験があります。
+
+画像には、次の文字を大きく読みやすく入れてください。
+- ぞのりん骨折完全復活祭
+- 11月11日
+- 18:00
+
+人物は添付画像のぞのりんだけ。白い三角巾で右腕を吊り、右足に白い装具を着けてください。
+ほかの人物・動物・マスコットは描かないでください。
+
+やわらかい鉛筆線と、少しくすんだ色の温かい手描きイラストにしてください。
+開始時刻は18:00。会場・参加費は未定なので、画像に入れないでください。</pre></section><section class="prompt" data-i="1"><div class="head"><div><h2>実演②-1｜ボラスタ共有スプシの土台を作る</h2><p>本文だけをコピーしてChatGPTへ送れます。</p></div><button class="copy">コピー</button></div><pre>架空イベント「ぞのりん骨折完全復活祭」のボラスタ共有用Googleスプレッドシートを作りたいです。
+まずは次の3タブだけを作ってください。
+
+【ボラスタ名簿】
+A列から順に「No.」「役割」「ニックネーム」「名前」「Facebook」「X」「Instagram」を作る。
+No.は1〜40まで入れる。名前とSNSは空欄のままにする。
+役割は「リーダー」「投稿班」「サムネ班」「ライブ班」「盛り上げ隊」だけを選べるプルダウンにする。
+講座用なので、入力例は本名ではなく「投稿班A」「ライブ班B」のようなダミーの役割名・ニックネームだけにする。
+
+【タイスケ】
+1行目は仮の見出しとして、A1からE1へ順に大文字の A / B / C / D / E を入れる。まだ「時間」「やること」「担当」「確認すること」「進捗」には置き換えない。
+2行目以降は、A列を時間、B列をやること、C列を担当、D列を確認すること、E列を進捗として使う。
+A列には16:00〜22:00を30分刻みで入れる。
+当日の役割はまだ未決定なので、C列の入力例は人名や役割名ではなく、大文字の A / B / C / D / E を仮置きで使う。
+
+【担当スケジュール】
+A列に2026年8月27日から2026年11月11日までの日付、B列に曜日を入れる。
+C列は「投稿班」、D列は「サムネ班」、E列〜H列は「ライブ班①」「ライブ班②」「ライブ班③」「ライブ班④」にする。
+C列〜H列は、それぞれ「ボラスタ名簿」タブのC列に入力されたニックネームだけを選べるプルダウンにする。
+このタブはイベント前日までの準備担当を決めるためのもの。当日の役割はまだ作らない。
+
+【共通ルール】
+本名、住所、メールアドレス、電話番号、決済情報は入れない。
+1行1件、1セル1つの意味にする。
+1行目は固定し、フィルターと交互の行の色分けを付ける。
+直接スプシを作れない場合は、各タブの列名・入力例・プルダウンの設定手順を、Googleスプレッドシートで再現できる形で出してください。</pre></section><section class="prompt" data-i="2"><div class="head"><div><h2>実演②-2｜Tシャツ列と集計表を追加する</h2><p>本文だけをコピーしてChatGPTへ送れます。</p></div><button class="copy">コピー</button></div><pre>さっき作った「ボラスタ名簿」タブは残したまま、次の追加だけをしてください。
+
+1. Instagram列の右に「Tシャツサイズ」列を1つ追加する。
+2. Tシャツサイズは S / M / L / XL のプルダウンにする。
+3. ボラスタ名簿の右側、J列から「Tシャツサイズ集計表」を作る。
+4. 集計表にはサイズごとの人数が自動で分かるようにする。
+5. すでに入っているボラスタ名簿・タイスケ・担当スケジュールの内容は消したり作り直したりしない。
+
+直接スプシを編集できない場合は、追加する列、プルダウンの設定方法、集計表に入れる数式を、貼り付ける場所まで具体的に教えてください。</pre></section><section class="prompt" data-i="3"><div class="head"><div><h2>実演②-3｜当日役割を追加する</h2><p>本文だけをコピーしてChatGPTへ送れます。</p></div><button class="copy">コピー</button></div><pre>さっき作ったボラスタ共有スプシは残したまま、当日の役割を追加してください。
+
+1. 「ボラスタ名簿」タブで、「役割」列の右に「当日役割」列を1つ追加する。
+2. 「当日役割」は、リーダー / 受付 / 案内 / 進行 / 写真 だけを選べるプルダウンにする。
+3. 列を追加したことで「ニックネーム」はD列へ移るため、「担当スケジュール」のプルダウン参照先もボラスタ名簿D列のニックネームへ直す。
+4. 「タイスケ」タブの1行目にある仮見出し A / B / C / D / E を、順に「時間」「やること」「担当」「確認すること」「進捗」へ置き換える。
+5. 正式見出しへ変更した後、「担当」列にある仮置き A / B / C / D / E を、次の表記へ置き換える。
+   - A｜リーダー
+   - B｜受付
+   - C｜案内
+   - D｜進行
+   - E｜写真
+6. すでにあるタブ・Tシャツ列・集計表・担当スケジュールを消したり作り直したりしない。
+
+直接スプシを編集できない場合は、追加する列、プルダウンの設定、参照先の直し方、タイスケの置き換え方法を貼り付ける場所まで具体的に教えてください。</pre></section><section class="prompt" data-i="4"><div class="head"><div><h2>実演③｜アンケートフォームを作る</h2><p>本文だけをコピーしてChatGPTへ送れます。</p></div><button class="copy">コピー</button></div><pre>ぞのりん骨折完全復活祭／利き手封印食事会
+このイベントのアンケートをGoogleフォームで作りたい
+
+# 次回のために判断したいこと
+- 満足度
+- 印象に残ったこと
+- 困ったこと・改善したいこと
+- 次に参加したい企画
+
+GASで実行できるコードと手順も知りたい</pre></section>
+</main>
+</div>
+<script>
+const tabs=[...document.querySelectorAll('button.tab[data-i]')];
+const prompts=[...document.querySelectorAll('.prompt')];
+function show(i){
+  tabs.forEach((tab,n)=>{const active=n===i;tab.classList.toggle('active',active);tab.setAttribute('aria-pressed',String(active))});
+  prompts.forEach((prompt,n)=>prompt.classList.toggle('active',n===i));
+  history.replaceState(null,'','#p'+(i+1));
+}
+tabs.forEach((button,i)=>button.addEventListener('click',()=>show(i)));
+document.querySelectorAll('.copy').forEach(button=>button.addEventListener('click',async()=>{
+  const text=button.closest('.prompt').querySelector('pre').innerText;
+  try{
+    await navigator.clipboard.writeText(text);
+    const original=button.textContent;
+    button.textContent='コピー済み';
+    setTimeout(()=>button.textContent=original,1200);
+  }catch(error){
+    button.textContent='選択してコピーしてください';
+  }
+}));
+show(Math.max(0,Math.min(tabs.length-1,(+location.hash.replace('#p','')||1)-1)));
+</script>
+</body>
+</html>

@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="11月11日開催予定の架空イベント『ぞのりん骨折完全復活祭』講座用案内ページ見本です。実際の申込み・決済・個人情報入力はありません。">
+  <meta property="og:title" content="ぞのりん骨折完全復活祭｜講座用完成見本">
+  <meta property="og:description" content="利き腕を三角巾で吊り、反対の手で料理を食べながら、骨折からの完全復活を笑って祝う架空イベントです。">
+  <meta property="og:type" content="website">
+  <title>ぞのりん骨折完全復活祭｜講座用完成見本</title>
+  <style>
+    :root {
+      --ink: #403a34;
+      --ink-soft: #6f665e;
+      --paper: #f6f0e5;
+      --paper-light: #fffaf0;
+      --red: #a85f52;
+      --red-dark: #7f443b;
+      --green: #74806b;
+      --green-dark: #566250;
+      --yellow: #d7b56d;
+      --blue: #7b9292;
+      --line: rgba(64, 58, 52, .72);
+      --shadow: rgba(64, 58, 52, .14);
+      --content: 720px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background-color: #ded3c1;
+      background-image:
+        radial-gradient(circle at 20% 15%, rgba(255,255,255,.4) 0 1px, transparent 1.7px),
+        radial-gradient(circle at 70% 80%, rgba(77,64,53,.09) 0 .7px, transparent 1.4px);
+      background-size: 19px 23px, 17px 21px;
+      font-family: "Yu Mincho", "Hiragino Mincho ProN", "Hiragino Kaku Gothic ProN", "Yu Gothic", serif;
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img { display: block; max-width: 100%; }
+
+    .page {
+      width: min(100%, 860px);
+      margin: 0 auto;
+      overflow: hidden;
+      background-color: var(--paper);
+      background-image:
+        linear-gradient(90deg, rgba(133,105,75,.025) 50%, transparent 50%),
+        radial-gradient(circle at 30% 20%, rgba(255,255,255,.75) 0 1px, transparent 1.8px),
+        radial-gradient(circle at 65% 70%, rgba(85,66,48,.05) 0 .8px, transparent 1.6px);
+      background-size: 4px 100%, 15px 18px, 18px 21px;
+      box-shadow: 0 0 44px rgba(53, 44, 36, .18);
+    }
+
+    .demo-ribbon {
+      padding: 9px 18px;
+      color: #fdf8ee;
+      background: var(--ink);
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-align: center;
+    }
+
+    .wrap {
+      width: min(calc(100% - 40px), var(--content));
+      margin-inline: auto;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 780px;
+      padding: 50px 0 70px;
+      isolation: isolate;
+    }
+
+    .hero::before,
+    .hero::after {
+      position: absolute;
+      z-index: -1;
+      content: "";
+      border-radius: 45% 55% 42% 58%;
+      filter: blur(.2px);
+    }
+
+    .hero::before {
+      top: -110px;
+      right: -140px;
+      width: 420px;
+      height: 430px;
+      background: rgba(168, 95, 82, .17);
+      transform: rotate(12deg);
+    }
+
+    .hero::after {
+      bottom: 40px;
+      left: -150px;
+      width: 390px;
+      height: 330px;
+      background: rgba(116, 128, 107, .18);
+      transform: rotate(-14deg);
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 20px;
+      color: var(--red-dark);
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .12em;
+    }
+
+    .eyebrow::before {
+      width: 34px;
+      height: 2px;
+      content: "";
+      background: currentColor;
+      transform: rotate(-3deg);
+    }
+
+    .date-lockup {
+      display: flex;
+      align-items: flex-end;
+      gap: 8px;
+      margin-bottom: 12px;
+      color: var(--red-dark);
+      font-family: Georgia, "Yu Mincho", serif;
+      font-weight: 700;
+      line-height: .82;
+    }
+
+    .date-lockup .month,
+    .date-lockup .day { font-size: clamp(72px, 18vw, 124px); }
+    .date-lockup .dot { padding-bottom: .06em; font-size: clamp(48px, 10vw, 78px); }
+
+    h1 {
+      max-width: 680px;
+      margin: 0;
+      font-size: clamp(40px, 10vw, 72px);
+      font-weight: 800;
+      letter-spacing: -.055em;
+      line-height: 1.14;
+    }
+
+    h1 .small-line {
+      display: block;
+      margin-bottom: 6px;
+      font-size: .42em;
+      letter-spacing: .08em;
+    }
+
+    .hero-copy {
+      max-width: 540px;
+      margin: 22px 0 32px;
+      font-size: clamp(17px, 4vw, 21px);
+      font-weight: 700;
+      line-height: 1.8;
+    }
+
+    .hero-art {
+      position: relative;
+      width: min(100%, 650px);
+      margin: 0 auto;
+      padding: 10px;
+      background: #fbf7ee;
+      border: 1.7px solid var(--line);
+      border-radius: 5px 11px 6px 9px;
+      box-shadow: 12px 14px 0 var(--shadow);
+      transform: rotate(-1.1deg);
+    }
+
+    .hero-art::before,
+    .hero-art::after {
+      position: absolute;
+      z-index: 2;
+      width: 76px;
+      height: 25px;
+      content: "";
+      background: rgba(220, 200, 156, .56);
+      border: 1px solid rgba(117, 95, 66, .2);
+      box-shadow: inset 0 0 7px rgba(255,255,255,.45);
+    }
+
+    .hero-art::before { top: -10px; left: 42px; transform: rotate(-7deg); }
+    .hero-art::after { right: 35px; bottom: -10px; transform: rotate(6deg); }
+
+    .hero-art img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 2px;
+      filter: saturate(.82) contrast(.97) sepia(.06);
+    }
+
+    .scroll-note {
+      margin: 34px auto 0;
+      color: var(--ink-soft);
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      font-size: 12px;
+      letter-spacing: .1em;
+      text-align: center;
+    }
+
+    .section {
+      position: relative;
+      padding: 86px 0;
+    }
+
+    .section + .section::before {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      width: min(calc(100% - 80px), 620px);
+      height: 1px;
+      content: "";
+      background: var(--line);
+      opacity: .35;
+      transform: translateX(-50%) rotate(-.4deg);
+    }
+
+    .section-number {
+      display: block;
+      margin-bottom: 9px;
+      color: var(--red);
+      font-family: Georgia, serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: .14em;
+    }
+
+    h2 {
+      margin: 0 0 22px;
+      font-size: clamp(29px, 7vw, 46px);
+      letter-spacing: -.04em;
+      line-height: 1.35;
+    }
+
+    .lead {
+      margin: 0;
+      font-size: clamp(17px, 3.8vw, 20px);
+      font-weight: 700;
+    }
+
+    .experience-figure {
+      margin: 38px 0 42px;
+      padding: 9px;
+      background: var(--paper-light);
+      border: 1.7px solid var(--line);
+      border-radius: 7px 4px 9px 5px;
+      box-shadow: 10px 11px 0 var(--shadow);
+      transform: rotate(.8deg);
+    }
+
+    .experience-figure img {
+      width: 100%;
+      border-radius: 3px;
+      filter: saturate(.8) contrast(.97) sepia(.07);
+    }
+
+    .experience-figure figcaption {
+      padding: 8px 4px 1px;
+      color: var(--ink-soft);
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .steps {
+      display: grid;
+      gap: 22px;
+      margin-top: 40px;
+    }
+
+    .step {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 17px;
+      align-items: start;
+    }
+
+    .step-number {
+      display: grid;
+      width: 58px;
+      aspect-ratio: 1;
+      place-items: center;
+      color: #fffaf0;
+      background: var(--red);
+      border-radius: 46% 54% 49% 51%;
+      font-family: Georgia, serif;
+      font-size: 20px;
+      font-weight: 700;
+      transform: rotate(-4deg);
+    }
+
+    .step:nth-child(2) .step-number { background: var(--green); transform: rotate(3deg); }
+    .step:nth-child(3) .step-number { background: var(--blue); transform: rotate(-2deg); }
+
+    .step h3 { margin: 0 0 5px; font-size: 20px; line-height: 1.5; }
+    .step p { margin: 0; color: var(--ink-soft); }
+
+    .people-panel {
+      margin-top: 36px;
+      padding: 30px clamp(22px, 5vw, 40px);
+      background: rgba(255, 250, 240, .68);
+      border: 1.7px solid var(--line);
+      border-radius: 12px 6px 14px 8px;
+      box-shadow: 8px 9px 0 var(--shadow);
+      transform: rotate(-.6deg);
+    }
+
+    .people-panel p { margin: 0; }
+    .people-panel p + p { margin-top: 13px; }
+
+    .people-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin: 24px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .people-tags li {
+      padding: 7px 13px;
+      background: rgba(215, 181, 109, .28);
+      border: 1px solid rgba(64,58,52,.5);
+      border-radius: 999px;
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 34px 0 0;
+    }
+
+    .info-card {
+      min-height: 140px;
+      padding: 21px;
+      background: rgba(255,255,255,.44);
+      border: 1.5px solid var(--line);
+      border-radius: 8px 12px 7px 11px;
+    }
+
+    .info-card:nth-child(even) { transform: rotate(.45deg); }
+    .info-card:nth-child(odd) { transform: rotate(-.35deg); }
+
+    .info-label {
+      display: block;
+      margin-bottom: 9px;
+      color: var(--ink-soft);
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .1em;
+    }
+
+    .info-value {
+      display: block;
+      font-size: clamp(22px, 5vw, 31px);
+      font-weight: 800;
+      line-height: 1.35;
+    }
+
+    .undecided .info-value {
+      color: var(--red-dark);
+      text-decoration-line: underline;
+      text-decoration-style: wavy;
+      text-decoration-thickness: 1.5px;
+      text-underline-offset: 7px;
+    }
+
+    .fact-note {
+      margin: 28px 0 0;
+      padding-left: 17px;
+      color: var(--ink-soft);
+      border-left: 3px solid var(--yellow);
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      font-size: 13px;
+    }
+
+    .cta {
+      position: relative;
+      padding: 94px 0 88px;
+      color: #fffaf0;
+      overflow: hidden;
+      background: var(--green-dark);
+      text-align: center;
+    }
+
+    .cta::before,
+    .cta::after {
+      position: absolute;
+      content: "";
+      border: 1px solid rgba(255,250,240,.18);
+      border-radius: 48% 52% 46% 54%;
+    }
+
+    .cta::before { top: -130px; left: -100px; width: 340px; height: 310px; }
+    .cta::after { right: -120px; bottom: -150px; width: 360px; height: 360px; }
+    .cta h2 { margin-bottom: 15px; color: inherit; }
+    .cta p { margin: 0; }
+
+    .cta-button {
+      width: min(100%, 440px);
+      margin: 32px auto 0;
+      padding: 19px 24px;
+      color: #6b635b;
+      background: #ddd4c6;
+      border: 1.5px solid rgba(255,255,255,.75);
+      border-radius: 9px 13px 8px 12px;
+      box-shadow: 7px 8px 0 rgba(31, 41, 28, .25);
+      font: 800 18px/1.4 "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      cursor: not-allowed;
+      opacity: 1;
+    }
+
+    .cta-caption {
+      margin-top: 18px !important;
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      font-size: 12px;
+      opacity: .78;
+    }
+
+    footer {
+      padding: 24px 20px 28px;
+      color: var(--ink-soft);
+      background: #e8dece;
+      font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      font-size: 11px;
+      letter-spacing: .04em;
+      text-align: center;
+    }
+
+    @media (max-width: 620px) {
+      .hero { min-height: auto; padding-top: 42px; }
+      .section { padding: 72px 0; }
+      .info-grid { grid-template-columns: 1fr; }
+      .info-card { min-height: 116px; }
+      .hero-art { box-shadow: 8px 9px 0 var(--shadow); }
+    }
+
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="demo-ribbon">講座用の架空イベント見本｜実際の申込み・決済・個人情報入力はありません</div>
+
+    <header class="hero">
+      <div class="wrap">
+        <p class="eyebrow">笑って祝う、体験イベント</p>
+        <div class="date-lockup" aria-label="11月11日">
+          <span class="month">11</span><span class="dot">.</span><span class="day">11</span>
+        </div>
+        <h1><span class="small-line">ぞのりん</span>骨折完全復活祭</h1>
+        <p class="hero-copy">利き腕を三角巾で吊って、反対の手で料理を食べる。ちょっと不便で、かなり笑える一日を。</p>
+
+        <figure class="hero-art">
+          <img src="assets/zonorin-revival.jpg" alt="三角巾をしたぞのりんが、骨折からの完全復活祭を宣言している手描き風イラスト" width="1920" height="1080">
+        </figure>
+        <p class="scroll-note">この先で、体験の中身をご案内します ↓</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" aria-labelledby="experience-title">
+        <div class="wrap">
+          <span class="section-number">01 / EXPERIENCE</span>
+          <h2 id="experience-title">どんな体験？</h2>
+          <p class="lead">いつもの「食べる」を、あえて反対の手で。骨折中の不便さまで思い出に変えて、完全復活をみんなで笑って祝います。</p>
+
+          <figure class="experience-figure">
+            <img src="assets/opposite-hand-dinner.jpg" alt="参加者が利き腕を三角巾で吊り、反対の手で料理を食べている手描き風イラスト" width="1920" height="1080" loading="lazy">
+            <figcaption>体験イメージ（講座用の架空イベントです）</figcaption>
+          </figure>
+
+          <div class="steps">
+            <article class="step">
+              <span class="step-number" aria-hidden="true">1</span>
+              <div><h3>利き腕を三角巾で吊る</h3><p>普段なにげなく使っている利き腕を、イベント中だけお休みさせます。</p></div>
+            </article>
+            <article class="step">
+              <span class="step-number" aria-hidden="true">2</span>
+              <div><h3>反対の手で料理を食べる</h3><p>思ったより難しい。その不器用な時間ごと、みんなで楽しむ体験です。</p></div>
+            </article>
+            <article class="step">
+              <span class="step-number" aria-hidden="true">3</span>
+              <div><h3>笑って完全復活を祝う</h3><p>上手にできなくても大丈夫。笑える思い出にして、ぞのりんの復活を祝います。</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="people-title">
+        <div class="wrap">
+          <span class="section-number">02 / TOGETHER</span>
+          <h2 id="people-title">誰と楽しむ？</h2>
+          <p class="lead">イベントづくりやコミュニティ運営が好きな人たちと、ちょっと変わった体験を一緒に楽しみたい。</p>
+          <div class="people-panel">
+            <p>きれいに食べられなくても、それがこの日の正解。</p>
+            <p>誰かの不便さを想像しながら、失敗も笑いに変えられる人に来てほしいイベントです。</p>
+            <ul class="people-tags" aria-label="来てほしい人">
+              <li>イベント好き</li>
+              <li>コミュニティ運営が好き</li>
+              <li>笑える体験を楽しみたい</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="info-title">
+        <div class="wrap">
+          <span class="section-number">03 / INFORMATION</span>
+          <h2 id="info-title">現在決まっていること</h2>
+          <p class="lead">決まっていない情報は、決まっていないままお伝えします。</p>
+          <div class="info-grid">
+            <div class="info-card">
+              <span class="info-label">開催日</span>
+              <strong class="info-value">11月11日</strong>
+            </div>
+            <div class="info-card undecided">
+              <span class="info-label">開始時刻</span>
+              <strong class="info-value">未定</strong>
+            </div>
+            <div class="info-card undecided">
+              <span class="info-label">会場</span>
+              <strong class="info-value">未定</strong>
+            </div>
+            <div class="info-card undecided">
+              <span class="info-label">参加費</span>
+              <strong class="info-value">未定</strong>
+            </div>
+          </div>
+          <p class="fact-note">新しい情報が決まり次第、この案内ページに追記する想定の完成見本です。未定の項目を推測で補っていません。</p>
+        </div>
+      </section>
+    </main>
+
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="wrap">
+        <span class="section-number" style="color:#e3c98f">COMING SOON</span>
+        <h2 id="cta-title">参加してみたい、と思ったら。</h2>
+        <p>詳細の決定と申込みの準備を、もう少しお待ちください。</p>
+        <button class="cta-button" type="button" disabled>申込みは準備中</button>
+        <p class="cta-caption">このボタンは見本です。申込み・決済・情報送信は行われません。</p>
+      </div>
+    </section>
+
+    <footer>ぞのりん骨折完全復活祭｜AI×事務局講座 完成見本</footer>
+  </div>
+</body>
+</html>
